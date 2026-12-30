@@ -1,0 +1,10 @@
+export const MAX_ACTIVE_BANNERS = 10
+export const MAX_BANNER_UPLOAD_BYTES = 10 * 1024 * 1024 // 10 MB per source image
+export const MAX_BANNER_MULTI_FILES = 5
+export const MAX_BANNER_MULTI_TOTAL_BYTES = 32 * 1024 * 1024 // Bounded multi-upload ceiling
+export const MIN_BANNER_DIMENSION = 16
+export const MAX_BANNER_DIMENSION = 8000
+export const MAX_BANNER_DECODE_PIXELS = 40_000_000
+export const BANNER_TARGET_MAX_WIDTH = 2880
+export const BANNER_TARGET_MAX_HEIGHT = 1800
+export const BANNER_WEBP_QUALITY = 84
